@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-26",
   "books": [
     {
@@ -7,6 +7,7 @@
       "title": "Meditaciones",
       "author": "Marco Aurelio",
       "category": "Filosofía",
+      "source": "biblioteca",
       "hook": "El hombre más poderoso del mundo escribió un diario secreto no para presumir, sino para recordarse cómo ser justo y mantener la calma.",
       "coverPath": "covers/opds-30.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-30.jpg"
@@ -16,6 +17,7 @@
       "title": "Cartas a Lucilio",
       "author": "Séneca",
       "category": "Filosofía",
+      "source": "biblioteca",
       "hook": "No nos falta tiempo: lo malgastamos en miedos que nunca ocurren y en rutinas que ni siquiera elegimos.",
       "coverPath": "covers/opds-131.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-131.jpg"
@@ -25,6 +27,7 @@
       "title": "Así habló Zaratustra",
       "author": "Friedrich Nietzsche",
       "category": "Filosofía",
+      "source": "biblioteca",
       "hook": "Un profeta baja de la montaña para hacer la pregunta más incómoda de todas: ¿vives tu propia vida o una copia heredada?",
       "coverPath": "covers/opds-129.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-129.jpg"
@@ -34,6 +37,7 @@
       "title": "El mito de Sísifo",
       "author": "Albert Camus",
       "category": "Filosofía",
+      "source": "biblioteca",
       "hook": "Aunque el mundo no traiga un manual de sentido, hay que imaginar a Sísifo dichoso mientras empuja su roca cuesta arriba.",
       "coverPath": "covers/opds-135.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-135.jpg"
@@ -43,6 +47,7 @@
       "title": "La República",
       "author": "Platón",
       "category": "Filosofía",
+      "source": "biblioteca",
       "hook": "¿Y si todo lo que creemos real fueran solo sombras proyectadas en la pared de una caverna?",
       "coverPath": "covers/opds-128.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-128.jpg"
@@ -52,6 +57,7 @@
       "title": "La sociedad del cansancio",
       "author": "Byung-Chul Han",
       "category": "Filosofía",
+      "source": "biblioteca",
       "hook": "Ya nadie nos obliga a rendir hasta el límite: aprendimos a explotarnos a nosotros mismos llamándolo libertad.",
       "coverPath": "covers/opds-543.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-543.jpg"
@@ -61,6 +67,7 @@
       "title": "El arte de la guerra",
       "author": "Sun Tzu",
       "category": "Filosofía",
+      "source": "biblioteca",
       "hook": "La victoria más brillante no destruye al rival: lo vence mucho antes de que empiece la batalla.",
       "coverPath": "covers/opds-83.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-83.jpg"
@@ -70,6 +77,7 @@
       "title": "Cien años de soledad",
       "author": "Gabriel García Márquez",
       "category": "Ficción",
+      "source": "biblioteca",
       "hook": "En un pueblo llamado Macondo los muertos regresan a conversar y los errores de una familia se repiten durante un siglo entero.",
       "coverPath": "covers/opds-282.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-282.jpg"
@@ -79,6 +87,7 @@
       "title": "El amor en los tiempos del cólera",
       "author": "Gabriel García Márquez",
       "category": "Ficción",
+      "source": "biblioteca",
       "hook": "Esperar cincuenta años, nueve meses y cuatro días por un amor que nunca se rindió.",
       "coverPath": "covers/opds-177.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-177.jpg"
@@ -88,6 +97,7 @@
       "title": "El extranjero",
       "author": "Albert Camus",
       "category": "Ficción",
+      "source": "biblioteca",
       "hook": "A veces el mundo no condena el crimen, sino a quien se niega a fingir una tristeza que no siente.",
       "coverPath": "covers/opds-134.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-134.jpg"
@@ -97,6 +107,7 @@
       "title": "Matar a un ruiseñor",
       "author": "Harper Lee",
       "category": "Ficción",
+      "source": "biblioteca",
       "hook": "El valor verdadero no es un rifle ni un grito: es saber que estás derrotado antes de empezar y luchar de todos modos.",
       "coverPath": "covers/opds-204.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-204.jpg"
@@ -106,6 +117,7 @@
       "title": "Cometas en el cielo",
       "author": "Khaled Hosseini",
       "category": "Ficción",
+      "source": "biblioteca",
       "hook": "Una sola traición en la infancia puede perseguirte toda la vida, hasta que aparece la oportunidad de volver a ser bueno.",
       "coverPath": "covers/opds-235.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-235.jpg"
@@ -115,6 +127,7 @@
       "title": "Vida de Pi",
       "author": "Yann Martel",
       "category": "Ficción",
+      "source": "biblioteca",
       "hook": "Doscientos veintisiete días en un bote salvavidas en medio del océano… con un tigre de Bengala como única compañía.",
       "coverPath": "covers/opds-218.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-218.jpg"
@@ -124,6 +137,7 @@
       "title": "Las intermitencias de la muerte",
       "author": "José Saramago",
       "category": "Ficción",
+      "source": "biblioteca",
       "hook": "Al día siguiente nadie murió en el país. Lo que parecía un milagro se convierte en el caos más extraño de la historia.",
       "coverPath": "covers/opds-546.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-546.jpg"
@@ -133,6 +147,7 @@
       "title": "Don Quijote de la Mancha",
       "author": "Miguel de Cervantes",
       "category": "Clásicos",
+      "source": "biblioteca",
       "hook": "Tal vez la mayor locura no sea ver gigantes donde hay molinos, sino dejar de imaginar un mundo más noble.",
       "coverPath": "covers/opds-260.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-260.jpg"
@@ -142,6 +157,7 @@
       "title": "Crimen y castigo",
       "author": "Fiódor Dostoyevski",
       "category": "Clásicos",
+      "source": "biblioteca",
       "hook": "Una idea peligrosa en una habitación estrecha: ¿tiene un hombre extraordinario derecho a cruzar cualquier frontera moral?",
       "coverPath": "covers/opds-36.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-36.jpg"
@@ -151,6 +167,7 @@
       "title": "El retrato de Dorian Gray",
       "author": "Oscar Wilde",
       "category": "Clásicos",
+      "source": "biblioteca",
       "hook": "Su rostro permaneció joven e intacto mientras un cuadro oculto en el desván cargaba con cada pecado y cada mentira.",
       "coverPath": "covers/opds-240.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-240.jpg"
@@ -160,6 +177,7 @@
       "title": "El principito",
       "author": "Antoine de Saint-Exupéry",
       "category": "Clásicos",
+      "source": "biblioteca",
       "hook": "Todas las personas mayores fueron primero niños, aunque muy pocas logran recordarlo cuando miran las estrellas.",
       "coverPath": "covers/opds-2.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-2.jpg"
@@ -169,6 +187,7 @@
       "title": "El viejo y el mar",
       "author": "Ernest Hemingway",
       "category": "Clásicos",
+      "source": "biblioteca",
       "hook": "Un pescador, un mar inmenso y un pez gigante: un hombre puede ser destruido, pero nunca derrotado.",
       "coverPath": "covers/opds-60.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-60.jpg"
@@ -178,6 +197,7 @@
       "title": "Orgullo y prejuicio",
       "author": "Jane Austen",
       "category": "Clásicos",
+      "source": "biblioteca",
       "hook": "Pocas veces una primera impresión cuesta tan caro como cuando el orgullo choca con el ingenio en un salón lleno de miradas.",
       "coverPath": "covers/opds-79.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-79.jpg"
@@ -187,6 +207,7 @@
       "title": "La metamorfosis",
       "author": "Franz Kafka",
       "category": "Clásicos",
+      "source": "biblioteca",
       "hook": "Una mañana cualquiera despiertas transformado en un insecto… y tu mayor preocupación sigue siendo llegar tarde al trabajo.",
       "coverPath": "covers/opds-238.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-238.jpg"
@@ -196,6 +217,7 @@
       "title": "Dune",
       "author": "Frank Herbert",
       "category": "Ciencia Ficción",
+      "source": "biblioteca",
       "hook": "En el planeta más árido de la galaxia, el verdadero poder no nace de las armas, sino de quien logra vencer al miedo.",
       "coverPath": "covers/opds-18.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-18.jpg"
@@ -205,6 +227,7 @@
       "title": "Fahrenheit 451",
       "author": "Ray Bradbury",
       "category": "Ciencia Ficción",
+      "source": "biblioteca",
       "hook": "En una ciudad donde los bomberos queman libros en vez de apagar incendios, abrir una página es un acto de rebeldía.",
       "coverPath": "covers/opds-167.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-167.jpg"
@@ -214,6 +237,7 @@
       "title": "Un mundo feliz",
       "author": "Aldous Huxley",
       "category": "Ciencia Ficción",
+      "source": "biblioteca",
       "hook": "No hizo falta prohibir los libros ni imponer el dolor: bastó con anestesiar a todos con placer para que nadie quisiera pensar.",
       "coverPath": "covers/opds-214.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-214.jpg"
@@ -223,6 +247,7 @@
       "title": "Flores para Algernon",
       "author": "Daniel Keyes",
       "category": "Ciencia Ficción",
+      "source": "biblioteca",
       "hook": "Un experimento promete convertirlo en un genio… pero el precio de ver el mundo con lucidez puede ser la soledad más profunda.",
       "coverPath": "covers/opds-47.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-47.jpg"
@@ -232,6 +257,7 @@
       "title": "La Comunidad del Anillo",
       "author": "J. R. R. Tolkien",
       "category": "Fantasía",
+      "source": "biblioteca",
       "hook": "Incluso la persona más pequeña puede cambiar el curso del futuro cuando acepta llevar una carga que nadie más soporta.",
       "coverPath": "covers/opds-231.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-231.jpg"
@@ -241,6 +267,7 @@
       "title": "El Hobbit",
       "author": "J. R. R. Tolkien",
       "category": "Fantasía",
+      "source": "biblioteca",
       "hook": "Bastan trece enanos en tu puerta y una invitación inesperada para descubrir que eras mucho más valiente de lo que creías.",
       "coverPath": "covers/opds-113.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-113.jpg"
@@ -250,6 +277,7 @@
       "title": "Hábitos atómicos",
       "author": "James Clear",
       "category": "Desarrollo Personal",
+      "source": "biblioteca",
       "hook": "No te elevas al nivel de tus metas; desciendes al nivel de los pequeños sistemas que repites sin darte cuenta.",
       "coverPath": "covers/opds-431.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-431.jpg"
@@ -259,6 +287,7 @@
       "title": "Céntrate (Deep Work)",
       "author": "Cal Newport",
       "category": "Desarrollo Personal",
+      "source": "biblioteca",
       "hook": "En una época que premia la distracción constante, la capacidad de concentrarte sin interrupciones es casi un superpoder.",
       "coverPath": "covers/opds-533.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-533.jpg"
@@ -268,6 +297,7 @@
       "title": "Los cuatro acuerdos",
       "author": "Miguel Ruiz",
       "category": "Desarrollo Personal",
+      "source": "biblioteca",
       "hook": "Cuatro promesas sencillas bastan para soltar el peso de lo que otros opinan y recuperar la paz en tu propia cabeza.",
       "coverPath": "covers/opds-32.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-32.jpg"
@@ -277,6 +307,7 @@
       "title": "El poder del ahora",
       "author": "Eckhart Tolle",
       "category": "Desarrollo Personal",
+      "source": "biblioteca",
       "hook": "Casi todo tu sufrimiento vive en un pasado que ya no puedes cambiar o en un futuro que todavía no ocurre.",
       "coverPath": "covers/opds-415.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-415.jpg"
@@ -286,6 +317,7 @@
       "title": "La guerra del arte",
       "author": "Steven Pressfield",
       "category": "Desarrollo Personal",
+      "source": "biblioteca",
       "hook": "Hay una fuerza invisible que te convence de empezar mañana. Aprender a vencerla cambia todo lo que haces.",
       "coverPath": "covers/opds-539.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-539.jpg"
@@ -295,6 +327,7 @@
       "title": "Tiende tu cama",
       "author": "William H. McRaven",
       "category": "Desarrollo Personal",
+      "source": "biblioteca",
       "hook": "Si quieres cambiar el mundo, empieza por cumplir la tarea más pequeña de la mañana con disciplina.",
       "coverPath": "covers/opds-430.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-430.jpg"
@@ -304,6 +337,7 @@
       "title": "Rompe la barrera del no",
       "author": "Chris Voss",
       "category": "Desarrollo Personal",
+      "source": "biblioteca",
       "hook": "Un negociador de rehenes del FBI demuestra que las conversaciones más difíciles se ganan escuchando, no discutiendo.",
       "coverPath": "covers/opds-156.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-156.jpg"
@@ -313,6 +347,7 @@
       "title": "Empieza con el porqué",
       "author": "Simon Sinek",
       "category": "Negocios",
+      "source": "biblioteca",
       "hook": "La gente no compra lo que haces, sino la razón por la que lo haces. Y esa diferencia transforma equipos enteros.",
       "coverPath": "covers/opds-419.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-419.jpg"
@@ -322,6 +357,7 @@
       "title": "El método Lean Startup",
       "author": "Eric Ries",
       "category": "Negocios",
+      "source": "biblioteca",
       "hook": "El mayor riesgo no es construir mal un producto, sino pasar meses perfeccionando algo que nadie necesita.",
       "coverPath": "covers/opds-409.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-409.jpg"
@@ -331,6 +367,7 @@
       "title": "La estrategia del océano azul",
       "author": "W. Chan Kim y Renée Mauborgne",
       "category": "Negocios",
+      "source": "biblioteca",
       "hook": "Deja de pelear por migajas en un mercado saturado y aprende a volver irrelevante a la competencia.",
       "coverPath": "covers/opds-442.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-442.jpg"
@@ -340,6 +377,7 @@
       "title": "Las 48 leyes del poder",
       "author": "Robert Greene",
       "category": "Negocios",
+      "source": "biblioteca",
       "hook": "Tres mil años de historia humana condensados en las dinámicas silenciosas que deciden quién avanza y quién cae.",
       "coverPath": "covers/opds-133.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-133.jpg"
@@ -349,6 +387,7 @@
       "title": "La vaca púrpura",
       "author": "Seth Godin",
       "category": "Negocios",
+      "source": "biblioteca",
       "hook": "En un mundo lleno de opciones correctas pero aburridas, ser seguro es la forma más rápida de volverse invisible.",
       "coverPath": "covers/opds-449.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-449.jpg"
@@ -358,6 +397,7 @@
       "title": "Eso nunca funcionará",
       "author": "Marc Randolph",
       "category": "Negocios",
+      "source": "biblioteca",
       "hook": "La historia real de cómo una idea absurda de enviar DVDs por correo terminó cambiando para siempre la forma de ver cine.",
       "coverPath": "covers/opds-421.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-421.jpg"
@@ -367,6 +407,7 @@
       "title": "El libro negro del emprendedor",
       "author": "Fernando Trías de Bes",
       "category": "Negocios",
+      "source": "biblioteca",
       "hook": "Casi todos cuentan cómo triunfar; pocos te muestran con brutal honestidad los errores que hunden un proyecto antes de nacer.",
       "coverPath": "covers/opds-525.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-525.jpg"
@@ -376,6 +417,7 @@
       "title": "Cómo piensan los ricos",
       "author": "Morgan Housel",
       "category": "Finanzas",
+      "source": "biblioteca",
       "hook": "Manejar bien el dinero tiene menos que ver con fórmulas brillantes y mucho más con cómo te comportas cuando nadie mira.",
       "coverPath": "covers/opds-516.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-516.jpg"
@@ -385,6 +427,7 @@
       "title": "El hombre más rico de Babilonia",
       "author": "George S. Clason",
       "category": "Finanzas",
+      "source": "biblioteca",
       "hook": "Reglas escritas en tablillas antiguas que explican por qué, sin importar cuánto ganes, todo empieza por pagarte a ti primero.",
       "coverPath": "covers/opds-33.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-33.jpg"
@@ -394,6 +437,7 @@
       "title": "Un paso por delante de Wall Street",
       "author": "Peter Lynch",
       "category": "Finanzas",
+      "source": "biblioteca",
       "hook": "Las mejores oportunidades de inversión rara vez están en gráficos complejos: suelen estar frente a ti en tu vida diaria.",
       "coverPath": "covers/opds-567.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-567.jpg"
@@ -403,6 +447,7 @@
       "title": "El patrón bitcoin",
       "author": "Saifedean Ammous",
       "category": "Finanzas",
+      "source": "biblioteca",
       "hook": "Para entender el dinero del futuro, primero hay que preguntarse por qué casi todas las monedas de la historia perdieron valor.",
       "coverPath": "covers/opds-511.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-511.jpg"
@@ -412,6 +457,7 @@
       "title": "Principios para el nuevo orden mundial",
       "author": "Ray Dalio",
       "category": "Finanzas",
+      "source": "biblioteca",
       "hook": "Los imperios suben y caen siguiendo ciclos que se repiten desde hace quinientos años… y hoy volvemos a estar en uno.",
       "coverPath": "covers/opds-559.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-559.jpg"
@@ -421,6 +467,7 @@
       "title": "Sapiens",
       "author": "Yuval Noah Harari",
       "category": "Historia",
+      "source": "biblioteca",
       "hook": "¿Cómo un primate cualquiera terminó conquistando el planeta gracias a historias que solo existen en nuestra imaginación?",
       "coverPath": "covers/opds-472.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-472.jpg"
@@ -430,6 +477,7 @@
       "title": "Brevísima historia del tiempo",
       "author": "Stephen Hawking y Leonard Mlodinow",
       "category": "Ciencia",
+      "source": "biblioteca",
       "hook": "El universo no necesita ser intimidante: el espacio, el tiempo y los agujeros negros explicados con asombrosa claridad.",
       "coverPath": "covers/opds-310.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-310.jpg"
@@ -439,6 +487,7 @@
       "title": "Por qué dormimos",
       "author": "Matthew Walker",
       "category": "Ciencia",
+      "source": "biblioteca",
       "hook": "Quitarle horas al sueño no te hace más productivo: te roba memoria, criterio y años de vida sin que lo notes.",
       "coverPath": "covers/opds-467.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-467.jpg"
@@ -448,6 +497,7 @@
       "title": "El gen egoísta",
       "author": "Richard Dawkins",
       "category": "Ciencia",
+      "source": "biblioteca",
       "hook": "Una idea que da la vuelta a todo: ¿y si los organismos fuéramos solo el vehículo que usan los genes para cruzar los siglos?",
       "coverPath": "covers/opds-305.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-305.jpg"
@@ -457,6 +507,7 @@
       "title": "El universo elegante",
       "author": "Brian Greene",
       "category": "Ciencia",
+      "source": "biblioteca",
       "hook": "Lo que llamas vacío podría esconder dimensiones invisibles y cuerdas diminutas vibrando como música cósmica.",
       "coverPath": "covers/opds-336.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-336.jpg"
@@ -466,6 +517,7 @@
       "title": "La vida secreta de la mente",
       "author": "Mariano Sigman",
       "category": "Ciencia",
+      "source": "biblioteca",
       "hook": "Un viaje fascinante por cómo nacen tus ideas, por qué decides antes de saberlo y qué ocurre en tu cerebro cuando sueñas.",
       "coverPath": "covers/opds-545.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-545.jpg"
@@ -475,6 +527,7 @@
       "title": "Pensar rápido, pensar despacio",
       "author": "Daniel Kahneman",
       "category": "Psicología",
+      "source": "biblioteca",
       "hook": "Crees que decides con calma y lógica, hasta que descubres los atajos ocultos que manejan casi cada elección.",
       "coverPath": "covers/opds-556.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-556.jpg"
@@ -484,6 +537,7 @@
       "title": "El hombre en busca del sentido último",
       "author": "Viktor E. Frankl",
       "category": "Psicología",
+      "source": "biblioteca",
       "hook": "Cuando te quitan absolutamente todo, todavía queda una última libertad: elegir qué sentido le das a lo que vives.",
       "coverPath": "covers/opds-471.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-471.jpg"
@@ -493,6 +547,7 @@
       "title": "El hombre que confundió a su mujer con un sombrero",
       "author": "Oliver Sacks",
       "category": "Psicología",
+      "source": "biblioteca",
       "hook": "Casos clínicos tan asombrosos y humanos que demuestran lo frágil y prodigiosa que es nuestra mente.",
       "coverPath": "covers/opds-237.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-237.jpg"
@@ -502,6 +557,7 @@
       "title": "Respira",
       "author": "James Nestor",
       "category": "Psicología",
+      "source": "biblioteca",
       "hook": "Haces algo veinte mil veces al día… y descubrir que lo estabas haciendo mal puede cambiar tu energía y tu calma.",
       "coverPath": "covers/opds-561.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-561.jpg"
@@ -511,6 +567,7 @@
       "title": "Nunca te pares",
       "author": "Phil Knight",
       "category": "Biografía",
+      "source": "biblioteca",
       "hook": "Antes de ser un icono mundial, Nike fue solo un par de zapatos vendidos desde el maletero de un coche y mil noches sin dormir.",
       "coverPath": "covers/opds-459.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-459.jpg"
@@ -520,6 +577,7 @@
       "title": "Elon Musk",
       "author": "Ashlee Vance",
       "category": "Biografía",
+      "source": "biblioteca",
       "hook": "La mezcla explosiva de obsesión, riesgo extremo e ingeniería que llevó a un emprendedor a apostar todo en cohetes y autos eléctricos.",
       "coverPath": "covers/opds-418.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-418.jpg"
@@ -529,6 +587,7 @@
       "title": "Martes con mi viejo profesor",
       "author": "Mitch Albom",
       "category": "Biografía",
+      "source": "biblioteca",
       "hook": "Un último curso dictado cada martes, sin tareas ni exámenes, sobre la única asignatura que importa: aprender a vivir.",
       "coverPath": "covers/opds-63.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-63.jpg"
@@ -538,9 +597,970 @@
       "title": "¿Existe la suerte?",
       "author": "Nassim Nicholas Taleb",
       "category": "Ensayo",
+      "source": "biblioteca",
       "hook": "Cuántos éxitos admirados fueron en realidad pura casualidad… y cómo dejar de confundir el ruido con el talento.",
       "coverPath": "covers/opds-499.jpg",
       "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-499.jpg"
+    },
+    {
+      "id": "opds-250",
+      "title": "Anna Karenina",
+      "author": "Lev Tolstói",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Todas las familias felices se parecen; cada familia desdichada lo es a su manera, y el deseo no pide permiso para destruir.",
+      "coverPath": "covers/opds-250.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-250.jpg"
+    },
+    {
+      "id": "opds-242",
+      "title": "Apocalipsis",
+      "author": "Stephen King",
+      "category": "Ficción",
+      "source": "biblioteca",
+      "hook": "Una gripe borra al noventa y nueve por ciento del mundo… y el verdadero peligro empieza cuando los sobrevivientes eligen bando.",
+      "coverPath": "covers/opds-242.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-242.jpg"
+    },
+    {
+      "id": "opds-521",
+      "title": "El arte de no amargarse la vida",
+      "author": "Rafael Santandreu",
+      "category": "Psicología",
+      "source": "biblioteca",
+      "hook": "Casi todo el malestar nace de convertir preferencias normales en exigencias imposibles.",
+      "coverPath": "covers/opds-521.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-521.jpg"
+    },
+    {
+      "id": "opds-523",
+      "title": "El arte de tener siempre la razón",
+      "author": "Arthur Schopenhauer",
+      "category": "Filosofía",
+      "source": "biblioteca",
+      "hook": "Treinta y ocho trucos dialécticos tan afilados que aprenderás a reconocer al instante quién quiere la verdad y quién solo quiere ganar.",
+      "coverPath": "covers/opds-523.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-523.jpg"
+    },
+    {
+      "id": "opds-52",
+      "title": "Las aventuras de Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Usted ve, pero no observa: un detalle diminuto en un zapato basta para resolver un crimen imposible.",
+      "coverPath": "covers/opds-52.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-52.jpg"
+    },
+    {
+      "id": "opds-271",
+      "title": "Cartas a un joven poeta",
+      "author": "Rainer Maria Rilke",
+      "category": "Ensayo",
+      "source": "biblioteca",
+      "hook": "Vive las preguntas ahora mismo; quizá poco a poco, sin darte cuenta, termines viviendo dentro de la respuesta.",
+      "coverPath": "covers/opds-271.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-271.jpg"
+    },
+    {
+      "id": "opds-3",
+      "title": "El conde de Montecristo",
+      "author": "Alexandre Dumas",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Catorce años encerrado injustamente bastan para forjar la paciencia más implacable y la venganza más elegante de la literatura.",
+      "coverPath": "covers/opds-3.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-3.jpg"
+    },
+    {
+      "id": "opds-385",
+      "title": "Comunicación no violenta",
+      "author": "Marshall B. Rosenberg",
+      "category": "Comunicación",
+      "source": "biblioteca",
+      "hook": "Debajo de cada reproche o enojo hay una necesidad no dicha esperando ser escuchada.",
+      "coverPath": "covers/opds-385.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-385.jpg"
+    },
+    {
+      "id": "opds-175",
+      "title": "Confesiones de un chef",
+      "author": "Anthony Bourdain",
+      "category": "Biografía",
+      "source": "biblioteca",
+      "hook": "El caos, la adrenalina y la brutal honestidad detrás de las puertas de una cocina profesional a medianoche.",
+      "coverPath": "covers/opds-175.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-175.jpg"
+    },
+    {
+      "id": "opds-246",
+      "title": "Cumbres borrascosas",
+      "author": "Emily Brontë",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Un amor tan salvaje como el viento del páramo, capaz de consumir a dos generaciones enteras.",
+      "coverPath": "covers/opds-246.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-246.jpg"
+    },
+    {
+      "id": "opds-517",
+      "title": "Cómo suprimir las preocupaciones",
+      "author": "Dale Carnegie",
+      "category": "Desarrollo Personal",
+      "source": "biblioteca",
+      "hook": "Vive en compartimentos estancos de un solo día: la mayoría de lo que temes jamás llega a suceder.",
+      "coverPath": "covers/opds-517.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-517.jpg"
+    },
+    {
+      "id": "opds-190",
+      "title": "El código Da Vinci",
+      "author": "Dan Brown",
+      "category": "Thriller",
+      "source": "biblioteca",
+      "hook": "Un asesinato en el Louvre y una cadena de códigos ocultos en obras maestras que reescriben dos mil años de historia.",
+      "coverPath": "covers/opds-190.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-190.jpg"
+    },
+    {
+      "id": "opds-220",
+      "title": "De ratones y hombres",
+      "author": "John Steinbeck",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Dos amigos errantes comparten un sueño modesto en medio de una tierra dura que rara vez perdona.",
+      "coverPath": "covers/opds-220.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-220.jpg"
+    },
+    {
+      "id": "opds-139",
+      "title": "Deja de ser tú",
+      "author": "Joe Dispenza",
+      "category": "Desarrollo Personal",
+      "source": "biblioteca",
+      "hook": "Si piensas igual que ayer, eliges igual que ayer y repites tu pasado creyendo que estás construyendo un futuro.",
+      "coverPath": "covers/opds-139.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-139.jpg"
+    },
+    {
+      "id": "opds-349",
+      "title": "Demian",
+      "author": "Hermann Hesse",
+      "category": "Ficción",
+      "source": "biblioteca",
+      "hook": "El pájaro rompe el cascarón para nacer: quien quiere cambiar el mundo primero debe romper su propio mundo interior.",
+      "coverPath": "covers/opds-349.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-349.jpg"
+    },
+    {
+      "id": "opds-293",
+      "title": "La Divina Comedia",
+      "author": "Dante Alighieri",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "A mitad del camino de la vida, perderse en una selva oscura es el inicio del viaje más extraordinario jamás escrito.",
+      "coverPath": "covers/opds-293.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-293.jpg"
+    },
+    {
+      "id": "opds-55",
+      "title": "La escafandra y la mariposa",
+      "author": "Jean-Dominique Bauby",
+      "category": "Biografía",
+      "source": "biblioteca",
+      "hook": "Atrapado en un cuerpo inmóvil, dictó un libro entero parpadeando solo el ojo izquierdo para demostrar que la mente sigue libre.",
+      "coverPath": "covers/opds-55.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-55.jpg"
+    },
+    {
+      "id": "opds-425",
+      "title": "Esto es marketing",
+      "author": "Seth Godin",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "El buen marketing no persigue a todo el mundo: encuentra el problema real de las personas a las que vale la pena servir.",
+      "coverPath": "covers/opds-425.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-425.jpg"
+    },
+    {
+      "id": "opds-186",
+      "title": "Dr. Jekyll y Mr. Hyde",
+      "author": "Robert L. Stevenson",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "No somos una sola persona, sino dos fuerzas opuestas luchando por quedarse con el control en la penumbra.",
+      "coverPath": "covers/opds-186.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-186.jpg"
+    },
+    {
+      "id": "opds-534",
+      "title": "Focus",
+      "author": "Daniel Goleman",
+      "category": "Psicología",
+      "source": "biblioteca",
+      "hook": "La atención es el recurso más escaso de tu vida: aquello a lo que prestas atención termina moldeando quién eres.",
+      "coverPath": "covers/opds-534.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-534.jpg"
+    },
+    {
+      "id": "opds-72",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "El verdadero monstruo no nace en la mesa del laboratorio, sino en el momento en que su creador lo abandona por miedo.",
+      "coverPath": "covers/opds-72.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-72.jpg"
+    },
+    {
+      "id": "opds-217",
+      "title": "Grandes esperanzas",
+      "author": "Charles Dickens",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Una fortuna inesperada te abre las puertas del mundo… pero amenaza con borrar a quienes te quisieron cuando no tenías nada.",
+      "coverPath": "covers/opds-217.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-217.jpg"
+    },
+    {
+      "id": "opds-151",
+      "title": "El gran Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Una mansión iluminada cada noche por un hombre que solo mira una luz verde al otro lado de la bahía.",
+      "coverPath": "covers/opds-151.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-151.jpg"
+    },
+    {
+      "id": "opds-187",
+      "title": "El guardián entre el centeno",
+      "author": "J. D. Salinger",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Tres días vagando por Nueva York con el miedo silencioso de crecer y volverse falso.",
+      "coverPath": "covers/opds-187.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-187.jpg"
+    },
+    {
+      "id": "opds-248",
+      "title": "Una habitación propia",
+      "author": "Virginia Woolf",
+      "category": "Ensayo",
+      "source": "biblioteca",
+      "hook": "Para crear con libertad hace falta algo más concreto que inspiración: un espacio propio y tiempo sin interrupciones.",
+      "coverPath": "covers/opds-248.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-248.jpg"
+    },
+    {
+      "id": "opds-348",
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "La duda más famosa del teatro: cuando saber demasiado paraliza la acción y desnuda toda la corte.",
+      "coverPath": "covers/opds-348.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-348.jpg"
+    },
+    {
+      "id": "opds-481",
+      "title": "The Hard Thing About Hard Things",
+      "author": "Ben Horowitz",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "Nadie te explica qué hacer cuando el plan se rompe en pedazos y todo el equipo espera tu siguiente decisión.",
+      "coverPath": "covers/opds-481.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-481.jpg"
+    },
+    {
+      "id": "opds-152",
+      "title": "Harry Potter y la piedra filosofal",
+      "author": "J. K. Rowling",
+      "category": "Fantasía",
+      "source": "biblioteca",
+      "hook": "Una carta bajo la puerta cambia un armario bajo la escalera por un castillo donde la magia apenas comienza.",
+      "coverPath": "covers/opds-152.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-152.jpg"
+    },
+    {
+      "id": "opds-138",
+      "title": "Los hermanos Karamázov",
+      "author": "Fiódor Dostoyevski",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Un crimen familiar y cuatro hermanos que encarnan la duda, la pasión, la razón y la compasión humana.",
+      "coverPath": "covers/opds-138.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-138.jpg"
+    },
+    {
+      "id": "opds-530",
+      "title": "El hombre que calculaba",
+      "author": "Malba Tahan",
+      "category": "Ciencia",
+      "source": "biblioteca",
+      "hook": "En el desierto antiguo, cada problema imposible se rinde ante la elegancia inesperada de los números.",
+      "coverPath": "covers/opds-530.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-530.jpg"
+    },
+    {
+      "id": "opds-124",
+      "title": "La Ilíada",
+      "author": "Homero",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "La cólera de un hombre orgulloso incendia una guerra eterna donde hasta los dioses toman partido.",
+      "coverPath": "covers/opds-124.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-124.jpg"
+    },
+    {
+      "id": "opds-74",
+      "title": "A sangre fría",
+      "author": "Truman Capote",
+      "category": "Ensayo",
+      "source": "biblioteca",
+      "hook": "Un crimen real en un pueblo tranquilo contado con la precisión fría y hipnótica de una gran novela.",
+      "coverPath": "covers/opds-74.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-74.jpg"
+    },
+    {
+      "id": "opds-574",
+      "title": "Ideas que pegan",
+      "author": "Chip Heath y Dan Heath",
+      "category": "Comunicación",
+      "source": "biblioteca",
+      "hook": "Por qué unas ideas mueren en cinco minutos y otras se recuerdan durante décadas.",
+      "coverPath": "covers/opds-574.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-574.jpg"
+    },
+    {
+      "id": "opds-573",
+      "title": "Contagioso",
+      "author": "Jonah Berger",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "Lo que se vuelve viral casi nunca es suerte: sigue seis disparadores psicológicos sorprendentemente simples.",
+      "coverPath": "covers/opds-573.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-573.jpg"
+    },
+    {
+      "id": "opds-572",
+      "title": "Cómo construir una StoryBrand",
+      "author": "Donald Miller",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "Si tu cliente tiene que esforzarse para entender qué ofreces, ya lo perdiste: la claridad vende.",
+      "coverPath": "covers/opds-572.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-572.jpg"
+    },
+    {
+      "id": "opds-446",
+      "title": "La semana laboral de 4 horas",
+      "author": "Timothy Ferriss",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "No se trata de trabajar hasta agotarte por un retiro lejano, sino de rediseñar tu tiempo desde hoy.",
+      "coverPath": "covers/opds-446.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-446.jpg"
+    },
+    {
+      "id": "opds-347",
+      "title": "El lobo estepario",
+      "author": "Hermann Hesse",
+      "category": "Ficción",
+      "source": "biblioteca",
+      "hook": "Un hombre dividido entre la vida civilizada y un lobo solitario que se niega a encajar en el ruido cotidiano.",
+      "coverPath": "covers/opds-347.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-347.jpg"
+    },
+    {
+      "id": "opds-275",
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "El abismo entre la vida ordinaria que tenemos y los sueños perfectos que leímos alguna vez.",
+      "coverPath": "covers/opds-275.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-275.jpg"
+    },
+    {
+      "id": "opds-299",
+      "title": "El maestro y Margarita",
+      "author": "Mijaíl Bulgákov",
+      "category": "Ficción",
+      "source": "biblioteca",
+      "hook": "El diablo visita Moscú acompañado de un gato parlante… y solo un manuscrito quemado guarda la verdad.",
+      "coverPath": "covers/opds-299.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-299.jpg"
+    },
+    {
+      "id": "opds-81",
+      "title": "Matadero Cinco",
+      "author": "Kurt Vonnegut",
+      "category": "Ciencia Ficción",
+      "source": "biblioteca",
+      "hook": "Billy Pilgrim se ha despegado del tiempo: así es como se cuenta el absurdo de la guerra sin solemnidad.",
+      "coverPath": "covers/opds-81.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-81.jpg"
+    },
+    {
+      "id": "opds-569",
+      "title": "La meta",
+      "author": "Eliyahu M. Goldratt",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "Una fábrica al borde del cierre se salva con una pregunta simple: ¿dónde está tu verdadero cuello de botella?",
+      "coverPath": "covers/opds-569.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-569.jpg"
+    },
+    {
+      "id": "opds-35",
+      "title": "Moby Dick",
+      "author": "Herman Melville",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Una obsesión blanca tan grande como el océano arrastrando a toda una tripulación hacia lo desconocido.",
+      "coverPath": "covers/opds-35.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-35.jpg"
+    },
+    {
+      "id": "opds-180",
+      "title": "Moneyball",
+      "author": "Michael Lewis",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "Cómo un equipo sin presupuesto venció a los gigantes ignorando la tradición y escuchando los datos.",
+      "coverPath": "covers/opds-180.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-180.jpg"
+    },
+    {
+      "id": "opds-205",
+      "title": "La muerte de Iván Ilich",
+      "author": "Lev Tolstói",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Una pregunta brutal en el lecho final: ¿y si toda mi vida respetable estuvo equivocada?",
+      "coverPath": "covers/opds-205.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-205.jpg"
+    },
+    {
+      "id": "opds-125",
+      "title": "La Odisea",
+      "author": "Homero",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Diez años de tormentas, sirenas y monstruos para descubrir que el viaje más difícil es volver a casa.",
+      "coverPath": "covers/opds-125.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-125.jpg"
+    },
+    {
+      "id": "opds-307",
+      "title": "El proceso",
+      "author": "Franz Kafka",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Arrestado una mañana sin saber de qué se le acusa, un hombre entra en un laberinto donde nadie da respuestas.",
+      "coverPath": "covers/opds-307.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-307.jpg"
+    },
+    {
+      "id": "opds-132",
+      "title": "El Príncipe",
+      "author": "Nicolás Maquiavelo",
+      "category": "Filosofía",
+      "source": "biblioteca",
+      "hook": "El manual más honesto y polémico sobre cómo se conquista y se conserva el poder en el mundo real.",
+      "coverPath": "covers/opds-132.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-132.jpg"
+    },
+    {
+      "id": "opds-161",
+      "title": "Rebelión en la granja",
+      "author": "George Orwell",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Todos los animales son iguales… hasta que quienes escriben las reglas deciden que algunos son más iguales que otros.",
+      "coverPath": "covers/opds-161.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-161.jpg"
+    },
+    {
+      "id": "opds-37",
+      "title": "El señor de las moscas",
+      "author": "William Golding",
+      "category": "Ficción",
+      "source": "biblioteca",
+      "hook": "Una isla paradisíaca sin adultos basta para revelar qué tan fina es la capa de civilización que nos sostiene.",
+      "coverPath": "covers/opds-37.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-37.jpg"
+    },
+    {
+      "id": "opds-82",
+      "title": "Solaris",
+      "author": "Stanislaw Lem",
+      "category": "Ciencia Ficción",
+      "source": "biblioteca",
+      "hook": "Tal vez no buscamos otros mundos para entender el universo, sino para encontrarnos con un espejo de nosotros mismos.",
+      "coverPath": "covers/opds-82.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-82.jpg"
+    },
+    {
+      "id": "opds-478",
+      "title": "Superficiales",
+      "author": "Nicholas Carr",
+      "category": "Ensayo",
+      "source": "biblioteca",
+      "hook": "Internet nos da acceso a todo al instante… mientras entrena al cerebro para dejar de leer con profundidad.",
+      "coverPath": "covers/opds-478.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-478.jpg"
+    },
+    {
+      "id": "opds-447",
+      "title": "La teoría del todo",
+      "author": "Stephen Hawking",
+      "category": "Ciencia",
+      "source": "biblioteca",
+      "hook": "Un recorrido breve y luminoso desde el Big Bang hasta el misterio final de los agujeros negros.",
+      "coverPath": "covers/opds-447.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-447.jpg"
+    },
+    {
+      "id": "opds-448",
+      "title": "La tercera puerta",
+      "author": "Alex Banayan",
+      "category": "Desarrollo Personal",
+      "source": "biblioteca",
+      "hook": "El éxito casi nunca entra por la fila principal ni por la zona VIP: siempre hay una tercera puerta oculta.",
+      "coverPath": "covers/opds-448.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-448.jpg"
+    },
+    {
+      "id": "opds-482",
+      "title": "Titan",
+      "author": "Ron Chernow",
+      "category": "Biografía",
+      "source": "biblioteca",
+      "hook": "La historia sin filtros del hombre que levantó el mayor imperio industrial moderno y reinventó la filantropía.",
+      "coverPath": "covers/opds-482.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-482.jpg"
+    },
+    {
+      "id": "opds-453",
+      "title": "La transformación total de su dinero",
+      "author": "Dave Ramsey",
+      "category": "Finanzas",
+      "source": "biblioteca",
+      "hook": "No hace falta un truco sofisticado para salir de deudas: hace falta un plan simple y el coraje de seguirlo.",
+      "coverPath": "covers/opds-453.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-453.jpg"
+    },
+    {
+      "id": "opds-492",
+      "title": "Unreasonable Hospitality",
+      "author": "Will Guidara",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "Cuando tratas un detalle pequeño como si fuera extraordinario, la gente nunca olvida cómo la hiciste sentir.",
+      "coverPath": "covers/opds-492.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-492.jpg"
+    },
+    {
+      "id": "opds-88",
+      "title": "Las uvas de la ira",
+      "author": "John Steinbeck",
+      "category": "Clásicos",
+      "source": "biblioteca",
+      "hook": "Un viaje por carretera con todo perdido excepto la dignidad y la lealtad de una familia que no se rinde.",
+      "coverPath": "covers/opds-88.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-88.jpg"
+    },
+    {
+      "id": "opds-365",
+      "title": "Vigilar y castigar",
+      "author": "Michel Foucault",
+      "category": "Filosofía",
+      "source": "biblioteca",
+      "hook": "Las cárceles cambiaron de aspecto, pero el verdadero poder aprendió algo más eficaz: hacernos sentir siempre observados.",
+      "coverPath": "covers/opds-365.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-365.jpg"
+    },
+    {
+      "id": "opds-407",
+      "title": "El loco",
+      "author": "Kahlil Gibran",
+      "category": "Filosofía",
+      "source": "biblioteca",
+      "hook": "El día que me robaron mis máscaras, por fin vi el sol sin nada entre él y mi rostro.",
+      "coverPath": "covers/opds-407.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-407.jpg"
+    },
+    {
+      "id": "opds-389",
+      "title": "¡Crear o morir!",
+      "author": "Andrés Oppenheimer",
+      "category": "Negocios",
+      "source": "biblioteca",
+      "hook": "La esperanza de nuestro tiempo no está en repetir fórmulas viejas, sino en atreverse a innovar sin miedo al error.",
+      "coverPath": "covers/opds-389.jpg",
+      "coverUrl": "https://raw.githubusercontent.com/vmatos001/pausa-literaria-catalog/main/covers/opds-389.jpg"
+    },
+    {
+      "id": "ol-ol2010879w",
+      "title": "Padre rico, padre pobre",
+      "author": "Robert T. Kiyosaki",
+      "category": "Finanzas",
+      "source": "descubrir",
+      "hook": "Los ricos no trabajan por dinero: aprenden a hacer que cada activo trabaje para ellos mientras duermen.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8315302-L.jpg"
+    },
+    {
+      "id": "ol-ol1063267w",
+      "title": "Cómo ganar amigos e influir sobre las personas",
+      "author": "Dale Carnegie",
+      "category": "Desarrollo Personal",
+      "source": "descubrir",
+      "hook": "Casi nadie recuerda lo brillante que eres, pero todos recuerdan cómo los hiciste sentir cuando hablaron contigo.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/13314878-L.jpg"
+    },
+    {
+      "id": "ol-ol527464w",
+      "title": "Piense y hágase rico",
+      "author": "Napoleon Hill",
+      "category": "Finanzas",
+      "source": "descubrir",
+      "hook": "Antes de construir cualquier fortuna afuera, hay que derrotar las dudas que la frenan en la mente.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14542536-L.jpg"
+    },
+    {
+      "id": "ol-ol796465w",
+      "title": "El alquimista",
+      "author": "Paulo Coelho",
+      "category": "Ficción",
+      "source": "descubrir",
+      "hook": "Cuando deseas algo de verdad, el universo conspira… pero primero tienes que atreverte a cruzar el desierto.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/7414780-L.jpg"
+    },
+    {
+      "id": "ol-ol2629977w",
+      "title": "Los 7 hábitos de la gente altamente efectiva",
+      "author": "Stephen R. Covey",
+      "category": "Desarrollo Personal",
+      "source": "descubrir",
+      "hook": "No busques atajos para parecer eficaz: primero afila tu carácter, porque las raíces sostienen todo el árbol.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/10858579-L.jpg"
+    },
+    {
+      "id": "ol-ol19761410w",
+      "title": "Las leyes de la naturaleza humana",
+      "author": "Robert Greene",
+      "category": "Psicología",
+      "source": "descubrir",
+      "hook": "Entender por qué la gente actúa como actúa te da una calma que ninguna discusión puede quitarte.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/10170095-L.jpg"
+    },
+    {
+      "id": "ol-ol18108064w",
+      "title": "No me puedes lastimar",
+      "author": "David Goggins",
+      "category": "Biografía",
+      "source": "descubrir",
+      "hook": "Cuando tu mente te grita que ya no puedes más, apenas vas por el cuarenta por ciento de tu verdadera fuerza.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8305903-L.jpg"
+    },
+    {
+      "id": "ol-ol1968364w",
+      "title": "El arte de la seducción",
+      "author": "Robert Greene",
+      "category": "Psicología",
+      "source": "descubrir",
+      "hook": "No se convence a nadie con fuerza bruta, sino comprendiendo el deseo oculto que cada persona no se atreve a nombrar.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/917840-L.jpg"
+    },
+    {
+      "id": "ol-ol257943w",
+      "title": "Juego de tronos",
+      "author": "George R. R. Martin",
+      "category": "Fantasía",
+      "source": "descubrir",
+      "hook": "En el juego de tronos se gana o se muere; no existe término medio cuando el invierno ya está en camino.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/9269962-L.jpg"
+    },
+    {
+      "id": "ol-ol25436364w",
+      "title": "La montaña eres tú",
+      "author": "Brianna Wiest",
+      "category": "Desarrollo Personal",
+      "source": "descubrir",
+      "hook": "El obstáculo que llevas años intentando esquivar no está afuera: es el autosabotaje que te protege de cambiar.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/13838236-L.jpg"
+    },
+    {
+      "id": "ol-ol19096402w",
+      "title": "La paciente silenciosa",
+      "author": "Alex Michaelides",
+      "category": "Thriller",
+      "source": "descubrir",
+      "hook": "Le disparó cinco veces a su esposo y no volvió a pronunciar una sola palabra… hasta que un terapeuta se obsesionó con su silencio.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/9407338-L.jpg"
+    },
+    {
+      "id": "ol-ol81613w",
+      "title": "It (Eso)",
+      "author": "Stephen King",
+      "category": "Ficción",
+      "source": "descubrir",
+      "hook": "Un pueblo tranquilo esconde una promesa de infancia y un miedo antiguo que despierta cada veintisiete años.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8569284-L.jpg"
+    },
+    {
+      "id": "ol-ol5735363w",
+      "title": "Los juegos del hambre",
+      "author": "Suzanne Collins",
+      "category": "Ciencia Ficción",
+      "source": "descubrir",
+      "hook": "Veinticuatro jóvenes, una sola regla: sobrevivir para entretener a un capitolio que convierte el miedo en espectáculo.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/12646537-L.jpg"
+    },
+    {
+      "id": "ol-ol492658w",
+      "title": "El ladrón del rayo",
+      "author": "Rick Riordan",
+      "category": "Fantasía",
+      "source": "descubrir",
+      "hook": "Descubrir que los dioses del Olimpo siguen vivos suena épico… hasta que te acusan de robar el rayo de Zeus.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/7239831-L.jpg"
+    },
+    {
+      "id": "ol-ol17370186w",
+      "title": "Tan poca vida",
+      "author": "Hanya Yanagihara",
+      "category": "Ficción",
+      "source": "descubrir",
+      "hook": "Cuatro amigos en Nueva York descubren cuánto amor cabe en una vida marcada por heridas que nadie sabe nombrar.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/12065783-L.jpg"
+    },
+    {
+      "id": "ol-ol27729743w",
+      "title": "La asistenta",
+      "author": "Freida McFadden",
+      "category": "Thriller",
+      "source": "descubrir",
+      "hook": "Aceptó el trabajo en la mansión perfecta sin imaginar que las cerraduras de su habitación se cierran por fuera.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/15105883-L.jpg"
+    },
+    {
+      "id": "ol-ol43254128w",
+      "title": "El arte de estar solo",
+      "author": "Renuka Gavrani",
+      "category": "Desarrollo Personal",
+      "source": "descubrir",
+      "hook": "Dejar de temerle a la soledad es el momento exacto en que empiezas a disfrutar de tu propia compañía.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/15272672-L.jpg"
+    },
+    {
+      "id": "ol-ol39181496w",
+      "title": "La teoría Let Them",
+      "author": "Mel Robbins",
+      "category": "Desarrollo Personal",
+      "source": "descubrir",
+      "hook": "Dos palabras bastan para recuperar tu paz: deja que los demás hagan lo que quieran y enfócate en lo que sí controlas.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/15165806-L.jpg"
+    },
+    {
+      "id": "ol-ol5782000w",
+      "title": "Mil soles espléndidos",
+      "author": "Khaled Hosseini",
+      "category": "Ficción",
+      "source": "descubrir",
+      "hook": "En medio de una ciudad en ruinas, el vínculo entre dos mujeres se vuelve más fuerte que cualquier guerra.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8579790-L.jpg"
+    },
+    {
+      "id": "ol-ol21745884w",
+      "title": "Proyecto Hail Mary",
+      "author": "Andy Weir",
+      "category": "Ciencia Ficción",
+      "source": "descubrir",
+      "hook": "Despierta solo en una nave espacial sin recordar su nombre, con una única misión: salvar a la Tierra antes de que se apague el Sol.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/11200092-L.jpg"
+    },
+    {
+      "id": "ol-ol85892w",
+      "title": "Drácula",
+      "author": "Bram Stoker",
+      "category": "Clásicos",
+      "source": "descubrir",
+      "hook": "Escucha a los hijos de la noche: qué música tan inquietante hacen cuando la niebla envuelve el castillo.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/12216503-L.jpg"
+    },
+    {
+      "id": "ol-ol29226517w",
+      "title": "Alas de sangre",
+      "author": "Rebecca Yarros",
+      "category": "Fantasía",
+      "source": "descubrir",
+      "hook": "En un colegio de jinetes de dragón solo hay dos salidas: graduarse entre la élite o arder en el intento.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14407898-L.jpg"
+    },
+    {
+      "id": "ol-ol19714233w",
+      "title": "Ikigai",
+      "author": "Héctor García y Francesc Miralles",
+      "category": "Desarrollo Personal",
+      "source": "descubrir",
+      "hook": "El secreto de los centenarios de Okinawa cabe en una pregunta sencilla: ¿qué razón te hace levantarte cada mañana?",
+      "coverUrl": "https://covers.openlibrary.org/b/id/11300391-L.jpg"
+    },
+    {
+      "id": "ol-ol1874705w",
+      "title": "Cómo hablar con cualquier persona",
+      "author": "Leil Lowndes",
+      "category": "Comunicación",
+      "source": "descubrir",
+      "hook": "Noventa y dos pequeños gestos y frases convierten una charla incómoda en una conexión inmediata.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/58950-L.jpg"
+    },
+    {
+      "id": "ol-ol34224558w",
+      "title": "Nunca mientas",
+      "author": "Freida McFadden",
+      "category": "Thriller",
+      "source": "descubrir",
+      "hook": "Atrapados por una tormenta en la casa de una psiquiatra desaparecida, encuentran sus grabaciones… y una verdad terrible.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/13198561-L.jpg"
+    },
+    {
+      "id": "ol-ol273184w",
+      "title": "El inversor inteligente",
+      "author": "Benjamin Graham",
+      "category": "Finanzas",
+      "source": "descubrir",
+      "hook": "El mayor enemigo del inversionista casi nunca es el mercado: suele mirarlo cada mañana desde el espejo.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/36434-L.jpg"
+    },
+    {
+      "id": "ol-ol4461578w",
+      "title": "Trading en la zona",
+      "author": "Mark Douglas",
+      "category": "Finanzas",
+      "source": "descubrir",
+      "hook": "Tu resultado en el mercado no depende de predecir el próximo movimiento, sino de controlar cómo reaccionas a la incertidumbre.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/460625-L.jpg"
+    },
+    {
+      "id": "ol-ol17076473w",
+      "title": "Amanecer rojo",
+      "author": "Pierce Brown",
+      "category": "Ciencia Ficción",
+      "source": "descubrir",
+      "hook": "Trabajó toda su vida bajo la superficie de Marte… hasta descubrir que el cielo que le prometieron era una mentira.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/7316188-L.jpg"
+    },
+    {
+      "id": "ol-ol20068530w",
+      "title": "Verity",
+      "author": "Colleen Hoover",
+      "category": "Thriller",
+      "source": "descubrir",
+      "hook": "Contratada para terminar la saga de una autora célebre, encuentra una autobiografía oculta que jamás debió leer.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8747160-L.jpg"
+    },
+    {
+      "id": "ol-ol1037811w",
+      "title": "Alas de fuego",
+      "author": "A. P. J. Abdul Kalam",
+      "category": "Biografía",
+      "source": "descubrir",
+      "hook": "De vender periódicos en un pueblo costero a liderar el programa espacial de todo un país.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/9153819-L.jpg"
+    },
+    {
+      "id": "ol-ol22367098w",
+      "title": "El arte de la persuasión",
+      "author": "Bob Burg",
+      "category": "Negocios",
+      "source": "descubrir",
+      "hook": "La gente dice sí a quien siente que realmente busca su bien, no a quien presiona más fuerte.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/12719675-L.jpg"
+    },
+    {
+      "id": "ol-ol35137995w",
+      "title": "Cómo ganar al ajedrez",
+      "author": "Levy Rozman",
+      "category": "Ensayo",
+      "source": "descubrir",
+      "hook": "Ver tres jugadas adelante no es un don misterioso: es aprender a detectar los patrones que otros pasan por alto.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14135096-L.jpg"
+    },
+    {
+      "id": "ol-ol18020194w",
+      "title": "Romper el círculo",
+      "author": "Colleen Hoover",
+      "category": "Ficción",
+      "source": "descubrir",
+      "hook": "A veces la persona que más duele dejar atrás es también la única razón por la que tienes que ser valiente.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/10473609-L.jpg"
+    },
+    {
+      "id": "ol-ol5735360w",
+      "title": "En llamas",
+      "author": "Suzanne Collins",
+      "category": "Ciencia Ficción",
+      "source": "descubrir",
+      "hook": "Una sola chispa en la arena basta para encender una rebelión que ningún muro puede contener.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/12646539-L.jpg"
+    },
+    {
+      "id": "ol-ol20716197w",
+      "title": "Balada de pájaros cantores y serpientes",
+      "author": "Suzanne Collins",
+      "category": "Ciencia Ficción",
+      "source": "descubrir",
+      "hook": "Antes de convertirse en el tirano más temido de Panem, fue un joven ambicioso obligado a elegir entre piedad y poder.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14421833-L.jpg"
+    },
+    {
+      "id": "ol-ol17850410w",
+      "title": "El príncipe cruel",
+      "author": "Holly Black",
+      "category": "Fantasía",
+      "source": "descubrir",
+      "hook": "En una corte de hadas donde la belleza es un arma, una mortal aprende a ser más astuta que los inmortales.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8361789-L.jpg"
+    },
+    {
+      "id": "ol-ol16014245w",
+      "title": "Destrózame",
+      "author": "Tahereh Mafi",
+      "category": "Ciencia Ficción",
+      "source": "descubrir",
+      "hook": "Un solo toque suyo puede matar… pero un mundo en guerra quiere convertir su maldición en un arma.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/6974992-L.jpg"
+    },
+    {
+      "id": "ol-ol20646061w",
+      "title": "Asesinato para principiantes",
+      "author": "Holly Jackson",
+      "category": "Thriller",
+      "source": "descubrir",
+      "hook": "Cinco años después de un crimen cerrado por la policía, un proyecto escolar destapa que el verdadero culpable sigue libre.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/13156188-L.jpg"
+    },
+    {
+      "id": "ol-ol43426400w",
+      "title": "Amanecer en la cosecha",
+      "author": "Suzanne Collins",
+      "category": "Ciencia Ficción",
+      "source": "descubrir",
+      "hook": "En el quincuagésimo aniversario de los Juegos, el peligro se duplica antes de que se abran las puertas.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14847911-L.jpg"
+    },
+    {
+      "id": "ol-ol21216897w",
+      "title": "Hablando con psicópatas",
+      "author": "Christopher Berry-Dee",
+      "category": "Psicología",
+      "source": "descubrir",
+      "hook": "Conversaciones cara a cara dentro de prisiones de máxima seguridad para comprender qué ocurre en una mente sin empatía.",
+      "coverUrl": "https://covers.openlibrary.org/b/id/15250270-L.jpg"
     }
   ]
 }

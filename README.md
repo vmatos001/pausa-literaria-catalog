@@ -2,9 +2,12 @@
 
 Catálogo público de libros y frases que alimenta automáticamente a **Pausa Literaria TV** (Android TV y Fire TV Stick).
 
+- **`source: "biblioteca"`** — Libros de tu servidor OPDS con portadas optimizadas en `covers/`.
+- **`source: "descubrir"`** — Recomendaciones nuevas de **Open Library Trending** (año / histórico) con portadas verificadas.
+
 ## Cómo editar o agregar un libro
 
-Edita el archivo `books.json` directamente desde GitHub:
+Edita `books.json` directamente desde GitHub:
 
 ```json
 {
@@ -12,10 +15,10 @@ Edita el archivo `books.json` directamente desde GitHub:
   "title": "Título del libro",
   "author": "Autor",
   "category": "Ficción",
+  "source": "descubrir",
   "hook": "Frase atractiva que invite a empezar a leer este libro hoy.",
-  "coverUrl": "https://ejemplo.com/portada.jpg"
+  "coverUrl": "https://covers.openlibrary.org/b/id/123456-L.jpg"
 }
 ```
 
-- Puedes usar cualquier URL pública en `coverUrl` (`https://...`), o subir una imagen en `covers/` y poner `"coverPath": "covers/mi-portada.jpg"`.
-- Los televisores descargan los cambios automáticamente cada 6 horas o al pulsar **Actualizar catálogo** en Ajustes.
+Los televisores descargan los cambios automáticamente cada 6 horas o al pulsar **Actualizar catálogo** en Ajustes.
